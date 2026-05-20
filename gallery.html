@@ -4,117 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery | St. Paul's Academy</title>
-    <meta name="description" content="View the vibrant campus life, infrastructure, and events at St. Paul's Academy.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar solid-nav">
+    <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <img src="School Logo Sr. Sec. School.jpeg" alt="St. Paul's Academy Logo">
-                <div class="logo-text">
-                    <h1>St. Paul's Academy</h1>
-                    <span>Senior Secondary School</span>
-                </div>
+                <img src="School Logo Sr. Sec. School.jpeg" alt="Logo">
+                <div class="logo-text"><h1>St. Paul's Academy</h1></div>
             </a>
             <div class="nav-links">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="academics.html">Academics</a>
                 <a href="gallery.html" class="active">Gallery</a>
-                <a href="contact.html" class="btn btn-primary">Admissions / Contact</a>
+                <a href="contact.html">Contact</a>
             </div>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="3" y1="12" x2="21" y2="12"></line>
-                    <line x1="3" y1="6" x2="21" y2="6"></line>
-                    <line x1="3" y1="18" x2="21" y2="18"></line>
-                </svg>
-            </button>
         </div>
     </nav>
 
-    <!-- Page Header -->
     <header class="page-header">
-        <div class="header-content text-center">
-            <h1 class="page-title">Campus <span class="text-gradient">Gallery</span></h1>
-            <p class="page-subtitle">A Glimpse into Life at St. Paul's</p>
-        </div>
+        <h1 class="page-title">Campus Life</h1>
     </header>
 
-    <section class="section section-light pt-0">
-        <div class="section-container">
-            <div class="gallery-grid">
-                <!-- Image 1 -->
-                <div class="gallery-item floating-card p-0">
-                    <img src="WhatsApp Image 2026-05-20 at 2.15.25 PM (1).jpeg" alt="Flag Hoisting Ceremony" class="full-image">
-                    <div class="image-overlay">
-                        <h3>Flag Hoisting</h3>
-                        <p>Celebrating national pride and discipline.</p>
-                    </div>
-                </div>
-
-                <!-- Image 2 -->
-                <div class="gallery-item floating-card p-0">
-                    <img src="IMG-20241009-WA0003.jpg.jpeg" alt="Students in Uniform" class="full-image">
-                    <div class="image-overlay">
-                        <h3>Our Students</h3>
-                        <p>Nurturing young minds for a brighter future.</p>
-                    </div>
-                </div>
-
-                <!-- Image 3 -->
-                <div class="gallery-item floating-card p-0">
-                    <img src="SK145490.JPG.jpeg" alt="Students on the field" class="full-image">
-                    <div class="image-overlay">
-                        <h3>Sports & Activities</h3>
-                        <p>Encouraging physical fitness and teamwork.</p>
-                    </div>
-                </div>
-
-                <!-- Image 4 -->
-                <div class="gallery-item floating-card p-0">
-                    <img src="WhatsApp Image 2024-01-20 at 2.00.27 PM.jpeg" alt="School Event" class="full-image">
-                    <div class="image-overlay">
-                        <h3>Cultural Events</h3>
-                        <p>Fostering creativity and expression.</p>
-                    </div>
-                </div>
+    <section class="section">
+        <div class="section-container gallery-grid">
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-05-20 at 2.15.25 PM (1).jpeg" alt="Flag hoisting ceremony">
+            </div>
+            <div class="gallery-item">
+                <img src="IMG-20241009-WA0003.jpg.jpeg" alt="Students in uniform">
+            </div>
+            <div class="gallery-item">
+                <img src="SK145490.JPG.jpeg" alt="Students on the sports field">
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2024-01-20 at 2.00.27 PM.jpeg" alt="Yoga session">
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2024-01-20 at 2.20.10 PM.jpeg" alt="Skating activities">
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2024-01-20 at 2.00.50 PM.jpeg" alt="Library reading room">
+            </div>
+            <div class="gallery-item">
+                <img src="IMG-20240902-WA0001.jpg.jpeg" alt="Karate achievements">
             </div>
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <div class="logo-text">
-                    <h2>St. Paul's Academy</h2>
+    <footer>
+        <p>&copy; 2026 St. Paul's Academy. All rights reserved.</p>
+        <div class="partner-marquee-container">
+            <div class="partner-marquee">
+                <!-- Original Content -->
+                <div class="partner-marquee-content">
+                    <span class="partner-logo">CBSE AFFILIATED</span>
+                    <span class="partner-logo">SCOUTS & GUIDES</span>
+                    <span class="partner-logo">SKATING ASSOCIATION</span>
+                    <span class="partner-logo">KARATE FEDERATION</span>
+                    <span class="partner-logo">BRITISH COUNCIL</span>
                 </div>
-                <p>A next generation school providing quality education of International standards.</p>
+                <!-- Duplicate for Seamless Scroll -->
+                <div class="partner-marquee-content">
+                    <span class="partner-logo">CBSE AFFILIATED</span>
+                    <span class="partner-logo">SCOUTS & GUIDES</span>
+                    <span class="partner-logo">SKATING ASSOCIATION</span>
+                    <span class="partner-logo">KARATE FEDERATION</span>
+                    <span class="partner-logo">BRITISH COUNCIL</span>
+                </div>
             </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <a href="index.html">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="academics.html">Academics</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="contact.html">Contact</a>
-            </div>
-            <div class="footer-contact">
-                <h3>Contact</h3>
-                <p>Thimmavaram, Kancheepuram High Road,</p>
-                <p>Chengalpattu - 603101</p>
-                <p>Email: info@stpaulsacademy.com</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 St. Paul's Academy. All rights reserved.</p>
         </div>
     </footer>
-
     <script src="script.js"></script>
 </body>
 </html>
